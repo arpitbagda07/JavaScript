@@ -35,3 +35,27 @@ console.log(typeof heros); // object
 
 console.log(typeof myFunction) // function
 
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// Stack(Primitive), Heap(Non-Primitive) Memory Allocation
+
+let myYoutube = "abd" // stored in stack memory
+
+let anothername = myYoutube // copied by value, stored in stack memory
+anothername = "bossabd"
+
+console.log(myYoutube); // abd
+console.log(anothername); // bossabd
+
+let userOne = {
+    email: "user@google.com",
+    upi: "user@upi"
+}
+
+let userTwo = userOne // copied by reference, stored in heap memory
+
+userTwo.email = "arpit@google.com"
+
+console.log(userOne.email); // arpit@google.com
+console.log(userTwo.email); // arpit@google.com
+
